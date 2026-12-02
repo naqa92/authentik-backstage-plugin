@@ -63,10 +63,11 @@
     "@backstage/types": "^1.2.2",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.0.0",
+    "@typescript/native": "npm:typescript@~7.0.0",
     "eslint-plugin-jest": "^29.0.0",
     "jest": "^30.0.0",
     "jest-environment-jsdom": "^30.0.0",
-    "typescript": "~7.0.0"
+    "typescript": "npm:@typescript/typescript6@~6.0.2"
   },
   "resolutions": {
     "@octokit/plugin-paginate-rest": "^16.0.0",
