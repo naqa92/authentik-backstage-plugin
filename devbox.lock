@@ -1,9 +1,9 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "fnm@latest": {
-      "last_modified": "2026-10-02T22:55:44Z",
-      "resolved": "github:NixOS/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679#fnm",
+    "fnm@1.39.0": {
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#fnm",
       "source": "devbox-search",
       "version": "1.39.0",
       "systems": {
@@ -11,21 +11,21 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/xs5pnx06ilai6257m2s16mmg6qsaf9b3-fnm-1.39.0",
+              "path": "/nix/store/c623l9p67zgjvksz3xwilnwmri20xj2j-fnm-1.39.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/xs5pnx06ilai6257m2s16mmg6qsaf9b3-fnm-1.39.0"
+          "store_path": "/nix/store/c623l9p67zgjvksz3xwilnwmri20xj2j-fnm-1.39.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ccfb84a0rcanqnlkihlh2xpmb7fhkqcz-fnm-1.39.0",
+              "path": "/nix/store/7vazjmdrmxin2nxq82hcv08lmaf9is21-fnm-1.39.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ccfb84a0rcanqnlkihlh2xpmb7fhkqcz-fnm-1.39.0"
+          "store_path": "/nix/store/7vazjmdrmxin2nxq82hcv08lmaf9is21-fnm-1.39.0"
         },
         "x86_64-darwin": {
           "outputs": [
@@ -41,11 +41,11 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/b1y86c4j3id2b943907fl66z6v1p3df7-fnm-1.39.0",
+              "path": "/nix/store/nsp0qar9chk6fc80mr63hvz7a5cr5srs-fnm-1.39.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/b1y86c4j3id2b943907fl66z6v1p3df7-fnm-1.39.0"
+          "store_path": "/nix/store/nsp0qar9chk6fc80mr63hvz7a5cr5srs-fnm-1.39.0"
         }
       }
     },
