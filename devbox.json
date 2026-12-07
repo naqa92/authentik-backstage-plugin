@@ -1,6 +1,6 @@
 {
   "packages": [
-    "fnm@latest"
+    "fnm@1.39.0"
   ],
   "shell": {
     "init_hook": [
