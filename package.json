@@ -62,7 +62,7 @@
     "@backstage/plugin-catalog-node": "^3.0.0",
     "@backstage/types": "^1.2.2",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "@typescript/native": "npm:typescript@~7.0.0",
     "eslint-plugin-jest": "^29.0.0",
     "jest": "^30.0.0",
